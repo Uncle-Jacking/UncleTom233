@@ -1,0 +1,5 @@
+{
+  "name": "Figurine Scene Generator",
+  "description": "Upload a photo of a figurine, specify its height, and generate a realistic product scene of it on a computer desk with a custom toy box.",
+  "requestFramePermissions": []
+}
